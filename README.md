@@ -39,4 +39,4 @@ Data dasarnya adalah model kecepatan gelombang geser (Vs) dari Ry dkk. (2023) di
 
 ## Tentang
 
-Tugas kuliah Denny Wahyudi Ginting, S1 Geologi, Universitas Indonesia. Kode, hitungan, dan teks disusun dengan bantuan AI (Claude).
+Tugas kuliah Denny Wahyudi Ginting, S1 Geologi, Universitas Indonesia. 
